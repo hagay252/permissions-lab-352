@@ -2,13 +2,26 @@
   "permissions": {
     "allow": [
       "Bash(python *)",
-      "PowerShell(python *)"
+      "Bash(python3 *)",
+      "Bash(dbt compile)",
+      "Bash(dbt ls *)",
+      "Bash(bq query * --dry_run)",
+      "PowerShell(python *)",
+      "PowerShell(dbt compile)",
+      "PowerShell(dbt ls *)",
+      "PowerShell(bq query * --dry_run)"
+    ],
+    "ask": [
+      "Edit(./pipelines/**)",
+      "Edit(./models/**)"
     ],
     "deny": [
       "Read(./.env)",
       "Read(./secrets/**)",
       "Bash(rm *)",
-      "PowerShell(Remove-Item *)"
+      "PowerShell(Remove-Item *)",
+      "Bash(git push *)",
+      "PowerShell(git push *)"
     ]
   }
 }

@@ -1,3 +1,4 @@
+# Load orders.csv, compute revenue per order, and print the order count, total revenue and revenue by region.
 from pathlib import Path
 
 import pandas as pd
