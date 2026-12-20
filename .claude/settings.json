@@ -1,7 +1,14 @@
 {
   "permissions": {
     "allow": [
+      "Bash(python *)",
       "PowerShell(python *)"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Read(./secrets/**)",
+      "Bash(rm *)",
+      "PowerShell(Remove-Item *)"
     ]
   }
 }
